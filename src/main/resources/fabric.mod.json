@@ -1,0 +1,12 @@
+{
+  "schemaVersion": 1,
+  "id": "ancienttomes",
+  "version": "${version}",
+  "name": "Ancient Tomes",
+  "description": "Ancient Tomes raise enchantments above their normal maximum. Inspired by Quark and Quark Ancient Tomes Patch.",
+  "license": "MIT",
+  "environment": "*",
+  "entrypoints": { "main": ["kz.tomes.AncientTomes"] },
+  "mixins": ["ancienttomes.mixins.json"],
+  "depends": { "fabricloader": ">=0.20.1", "minecraft": "~26.3", "java": ">=25", "fabric-api": "*" }
+}
